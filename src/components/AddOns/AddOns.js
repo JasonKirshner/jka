@@ -5,7 +5,7 @@ import { useState } from 'react';
 const addOnsData = [
   {
     title: 'Microneedling',
-    price: '$75',
+    price: '$85',
   },
   {
     title: 'LED Light Therapy',
